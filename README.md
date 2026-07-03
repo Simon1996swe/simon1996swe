@@ -1,6 +1,6 @@
 <!-- ⌨️ Typing header -->
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=32&pause=1000&color=2ECC71&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Simon+%F0%9F%91%8B;Stock+Market+Enthusiast+%F0%9F%93%88;Always+Learning+Something+New+%F0%9F%8C%B1" alt="Typing SVG">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=32&pause=1000&color=2ECC71&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Simon+Kovac+%F0%9F%91%8B;Stock+Market+Enthusiast+%F0%9F%93%88;+Always+Learning+Something+New+%F0%9F%8C%B1" alt="Typing SVG">
 </p>
 
 <!-- 🌊 Wave divider -->
