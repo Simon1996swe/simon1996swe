@@ -25,12 +25,9 @@ Develop and maintain applications in C# / .NET Framework. Work items in Azure De
 **.NET Cloud Developer Intern — Bonfire Cloud & Engineering AB** *(Aug 2025 – May 2026)*
 Built a Software Factory entirely on-prem with open source: K3s clusters with GitLab CE & Argo CD, CI/CD pipelines with GitOps principles, containerized .NET 8 apps & REST APIs, Helm charts, Ingress-NGINX & MetalLB, Linux (Ubuntu, bash, systemctl) and kubectl troubleshooting.
 
-**Earlier:** Truck driver & machine operator at DFDS (2021–2024) · Technician at Star Bowling (2021–2022) · Assembler at Volvo Cars (2017–2019)
-
 ## 🎓 Education
 
-- **.NET Cloud Developer** — IT-Högskolan *(2024 – ongoing)*
-- Construction Programme — Plusgymnasiet *(2012 – 2015)*
+- **.NET Cloud Developer** — IT-Högskolan *(2024 – 2026)*
 
 ## 🧰 Tech & Tools
 
