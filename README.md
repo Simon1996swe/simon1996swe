@@ -10,7 +10,7 @@
 
 - 📈 I love **investing in stocks** — analyzing companies and markets
 - 🌱 Forever curious, always **learning new stuff**
-- 🛠️ Tinkering with **JavaScript & CSS** projects
+- 🛠️ Tinkering with **Cloud & SYSOPS** projects
 - 🤖 Exploring AI tools and automation
 
 ## 🧰 Tech & Tools
